@@ -1,2 +1,2 @@
 # picalc
-Pi Calculator for PC, currently for Windows.
+Pi Calculator for PC, currently for Linux.
